@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lessons | Code Academy</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="team.css">
+    <link rel="stylesheet" href="presentation.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Arabic Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">💻</span>
+                <h1>Code Academy</h1>
+            </div>
+            <div class="nav-right">
+                <div class="language-switch">
+                    <button id="lang-en" class="lang-btn active">EN</button>
+                    <button id="lang-ar" class="lang-btn">عر</button>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                    <li><a href="presentation.html" class="active" data-en="Lessons" data-ar="الدروس">Lessons</a></li>
+                    <li><a href="example.html" data-en="Examples" data-ar="أمثلة">Examples</a></li>
+                    <li><a href="questions.html" data-en="Quiz" data-ar="اختبار">Quiz</a></li>
+                    <li><a href="thanks.html" data-en="About" data-ar="حول">About</a></li>
+                </ul>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Presentation Hero -->
+    <section class="presentation-hero">
+        <div class="hero-content">
+            <div class="hero-badge" data-en="Programming Lessons" data-ar="دروس البرمجة">Programming Lessons</div>
+            <h1 data-en="Learn <span class='gradient-text'>Programming</span>" data-ar="تعلم <span class='gradient-text'>البرمجة</span>">Learn <span class="gradient-text">Programming</span></h1>
+            <p class="hero-subtitle" data-en="Interactive lessons with animations and examples" data-ar="دروس تفاعلية مع انيميشن وأمثلة">Interactive lessons with animations and examples</p>
+        </div>
+    </section>
+
+    <!-- Presentation Content -->
+    <section class="presentation-section">
+        <div class="container">
+            
+            <!-- Lesson 1: Variables - Detailed -->
+            <div class="slide">
+                <div class="slide-number">01</div>
+                <div class="slide-content">
+                    <h2 data-en="<i class='fas fa-box'></i> Variables - Storing Data" data-ar="<i class='fas fa-box'></i> المتغيرات - تخزين البيانات"><i class="fas fa-box"></i> Variables - Storing Data</h2>
+                    <div class="definition-box">
+                        <p data-en="Variables are containers that store data values" data-ar="المتغيرات هي حاويات تخزن قيم البيانات">Variables are containers that store data values</p>
+                    </div>
+                    
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 1: Creating Variables" data-ar="مثال 1: إنشاء متغيرات">Example 1: Creating Variables</div>
+                        <pre><code>let age = 25;              // عمر شخص
+let name = "Ahmed";        // اسم شخص
+let height = 175.5;        // الطول
+let isStudent = true;      // هل هو طالب؟</code></pre>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 2: Updating Variables" data-ar="مثال 2: تحديث المتغيرات">Example 2: Updating Variables</div>
+                        <pre><code>let score = 0;
+console.log(score);        // Output: 0
+
+score = 50;               // تحديث القيمة
+console.log(score);       // Output: 50
+
+score = score + 10;       // إضافة 10
+console.log(score);       // Output: 60</code></pre>
+                    </div>
+
+                    <div class="note-box blue">
+                        <i class="fas fa-star"></i>
+                        <p data-en="Types: String, Number, Boolean, Array, Object" data-ar="الأنواع: نص، رقم، منطقي، مصفوفة، كائن">Types: String, Number, Boolean, Array, Object</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lesson 2: Loops - For Loop -->
+            <div class="slide">
+                <div class="slide-number">02</div>
+                <div class="slide-content">
+                    <h2 data-en="<i class='fas fa-sync'></i> Loops - For Loop" data-ar="<i class='fas fa-sync'></i> الحلقات - حلقة For"><i class="fas fa-sync"></i> Loops - For Loop</h2>
+                    <div class="definition-box">
+                        <p data-en="The FOR loop repeats code a fixed number of times" data-ar="حلقة FOR تكرر الكود عدد مرات محدد">The FOR loop repeats code a fixed number of times</p>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 1: Simple For Loop" data-ar="مثال 1: حلقة For بسيطة">Example 1: Simple For Loop</div>
+                        <pre><code>// طباعة أرقام من 1 إلى 5
+for (let i = 1; i <= 5; i++) {
+    console.log(i);
+}
+// Output: 1, 2, 3, 4, 5</code></pre>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 2: Loop Through Array" data-ar="مثال 2: المرور على مصفوفة">Example 2: Loop Through Array</div>
+                        <pre><code>let fruits = ["تفاح", "برتقال", "موز"];
+
+for (let i = 0; i < fruits.length; i++) {
+    console.log(fruits[i]);
+}
+// Output: تفاح, برتقال, موز</code></pre>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 3: Calculate Sum" data-ar="مثال 3: حساب المجموع">Example 3: Calculate Sum</div>
+                        <pre><code>let sum = 0;
+for (let i = 1; i <= 10; i++) {
+    sum = sum + i;
+}
+console.log(sum);  // Output: 55</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lesson 3: Loops - While and Do-While -->
+            <div class="slide">
+                <div class="slide-number">03</div>
+                <div class="slide-content">
+                    <h2 data-en="<i class='fas fa-redo'></i> Loops - While Loops" data-ar="<i class='fas fa-redo'></i> الحلقات - حلقات While"><i class="fas fa-redo"></i> Loops - While Loops</h2>
+                    <div class="definition-box">
+                        <p data-en="WHILE loop repeats code while a condition is true" data-ar="حلقة WHILE تكرر الكود طالما الشرط صحيح">WHILE loop repeats code while a condition is true</p>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 1: While Loop" data-ar="مثال 1: حلقة While">Example 1: While Loop</div>
+                        <pre><code>let count = 1;
+while (count <= 5) {
+    console.log(count);
+    count = count + 1;
+}
+// Output: 1, 2, 3, 4, 5</code></pre>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 2: Do-While Loop" data-ar="مثال 2: حلقة Do-While">Example 2: Do-While Loop</div>
+                        <pre><code>let x = 1;
+do {
+    console.log(x);
+    x = x + 1;
+} while (x <= 5);
+// Output: 1, 2, 3, 4, 5</code></pre>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 3: User Input Loop" data-ar="مثال 3: حلقة إدخال المستخدم">Example 3: Count Down</div>
+                        <pre><code>let countdown = 5;
+while (countdown > 0) {
+    console.log(countdown);
+    countdown--;
+}
+console.log("Go!");  // Output: 5, 4, 3, 2, 1, Go!</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lesson 4: Functions - Basic -->
+            <div class="slide">
+                <div class="slide-number">04</div>
+                <div class="slide-content">
+                    <h2 data-en="<i class='fas fa-cogs'></i> Functions - Reusable Code" data-ar="<i class='fas fa-cogs'></i> الدوال - كود قابل للإعادة"><i class="fas fa-cogs"></i> Functions - Reusable Code</h2>
+                    <div class="definition-box">
+                        <p data-en="Functions are reusable blocks of code that perform specific tasks" data-ar="الدوال هي كتل كود قابلة للإعادة تقوم بمهام محددة">Functions are reusable blocks of code that perform specific tasks</p>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 1: Simple Function" data-ar="مثال 1: دالة بسيطة">Example 1: Simple Function</div>
+                        <pre><code>function sayHello() {
+    console.log("مرحبا بك!");
+}
+
+sayHello();       // استدعاء الدالة
+sayHello();       // استدعاء مجددا
+// Output: مرحبا بك!, مرحبا بك!</code></pre>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 2: Function with Parameters" data-ar="مثال 2: دالة مع معاملات">Example 2: Function with Parameters</div>
+                        <pre><code>function greet(name) {
+    console.log("مرحبا " + name);
+}
+
+greet("أحمد");    // Output: مرحبا أحمد
+greet("فاطمة");   // Output: مرحبا فاطمة</code></pre>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 3: Function with Return" data-ar="مثال 3: دالة مع إرجاع قيمة">Example 3: Function with Return</div>
+                        <pre><code>function add(a, b) {
+    return a + b;
+}
+
+let result = add(5, 3);
+console.log(result);  // Output: 8</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lesson 5: Functions - Advanced -->
+            <div class="slide">
+                <div class="slide-number">05</div>
+                <div class="slide-content">
+                    <h2 data-en="<i class='fas fa-function'></i> Functions - Advanced Examples" data-ar="<i class='fas fa-function'></i> الدوال - أمثلة متقدمة"><i class="fas fa-function"></i> Functions - Advanced Examples</h2>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 1: Calculator Function" data-ar="مثال 1: دالة آلة حاسبة">Example 1: Calculator Function</div>
+                        <pre><code>function multiply(num1, num2) {
+    let result = num1 * num2;
+    return result;
+}
+
+console.log(multiply(4, 5));   // Output: 20
+console.log(multiply(10, 3));  // Output: 30</code></pre>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 2: Check Number" data-ar="مثال 2: فحص الرقم">Example 2: Check Number</div>
+                        <pre><code>function isEven(num) {
+    if (num % 2 === 0) {
+        return true;  // الرقم زوجي
+    } else {
+        return false; // الرقم فردي
+    }
+}
+
+console.log(isEven(4));  // Output: true
+console.log(isEven(7));  // Output: false</code></pre>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 3: Calculate Average" data-ar="مثال 3: حساب المتوسط">Example 3: Calculate Average</div>
+                        <pre><code>function average(a, b, c) {
+    let sum = a + b + c;
+    let avg = sum / 3;
+    return avg;
+}
+
+let myAverage = average(80, 90, 85);
+console.log(myAverage);  // Output: 85</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lesson 6: Algorithms - What are They -->
+            <div class="slide">
+                <div class="slide-number">06</div>
+                <div class="slide-content">
+                    <h2 data-en="<i class='fas fa-sitemap'></i> Algorithms - Problem Solving Steps" data-ar="<i class='fas fa-sitemap'></i> الخوارزميات - خطوات حل المشاكل"><i class="fas fa-sitemap"></i> Algorithms - Problem Solving Steps</h2>
+                    <div class="definition-box">
+                        <p data-en="An algorithm is a step-by-step procedure to solve a problem" data-ar="الخوارزمية هي إجراء خطوة بخطوة لحل مشكلة">An algorithm is a step-by-step procedure to solve a problem</p>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 1: Find Maximum Number" data-ar="مثال 1: إيجاد أكبر رقم">Example 1: Find Maximum Number</div>
+                        <pre><code>function findMax(arr) {
+    let max = arr[0];  // البداية برقم الأول
+    for (let i = 1; i < arr.length; i++) {
+        if (arr[i] > max) {
+            max = arr[i];  // تحديث إذا وجدنا أكبر
+        }
+    }
+    return max;
+}
+
+console.log(findMax([5, 2, 8, 1, 9]));  // Output: 9</code></pre>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 2: Reverse a String" data-ar="مثال 2: عكس النص">Example 2: Reverse a String</div>
+                        <pre><code>function reverseString(str) {
+    let reversed = "";
+    for (let i = str.length - 1; i >= 0; i--) {
+        reversed = reversed + str[i];
+    }
+    return reversed;
+}
+
+console.log(reverseString("مرحبا"));  // Output: ابحرم</code></pre>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 3: Count Occurrences" data-ar="مثال 3: عد التكرارات">Example 3: Count Occurrences</div>
+                        <pre><code>function countChar(str, char) {
+    let count = 0;
+    for (let i = 0; i < str.length; i++) {
+        if (str[i] === char) {
+            count++;
+        }
+    }
+    return count;
+}
+
+console.log(countChar("hello world", "l"));  // Output: 3</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lesson 7: Algorithms - Sorting Example -->
+            <div class="slide">
+                <div class="slide-number">07</div>
+                <div class="slide-content">
+                    <h2 data-en="<i class='fas fa-sort'></i> Algorithms - Sorting" data-ar="<i class='fas fa-sort'></i> الخوارزميات - الترتيب"><i class="fas fa-sort"></i> Algorithms - Sorting</h2>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 1: Bubble Sort Algorithm" data-ar="مثال 1: خوارزمية الفقاعة">Example 1: Bubble Sort Algorithm</div>
+                        <pre><code>function bubbleSort(arr) {
+    for (let i = 0; i < arr.length; i++) {
+        for (let j = 0; j < arr.length - i - 1; j++) {
+            if (arr[j] > arr[j + 1]) {
+                // تبديل
+                let temp = arr[j];
+                arr[j] = arr[j + 1];
+                arr[j + 1] = temp;
+            }
+        }
+    }
+    return arr;
+}
+
+console.log(bubbleSort([5, 2, 8, 1, 9]));
+// Output: [1, 2, 5, 8, 9]</code></pre>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 2: Simple Sort Method" data-ar="مثال 2: طريقة الترتيب السهلة">Example 2: Simple Sort Method</div>
+                        <pre><code>// طريقة سريعة باستخدام sort()
+let numbers = [5, 2, 8, 1, 9];
+numbers.sort((a, b) => a - b);
+console.log(numbers);  // Output: [1, 2, 5, 8, 9]
+
+// لترتيب نصي
+let fruits = ["موز", "تفاح", "برتقال"];
+fruits.sort();
+console.log(fruits);  // Output: [تفاح, برتقال, موز]</code></pre>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 3: Linear Search" data-ar="مثال 3: البحث الخطي">Example 3: Linear Search</div>
+                        <pre><code>function search(arr, target) {
+    for (let i = 0; i < arr.length; i++) {
+        if (arr[i] === target) {
+            return i;  // وجدناه في الموضع i
+        }
+    }
+    return -1;  // لم نجده
+}
+
+console.log(search([1, 5, 3, 7, 2], 7));  // Output: 3
+console.log(search([1, 5, 3, 7, 2], 9));  // Output: -1</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lesson 8: Debugging - Finding Errors -->
+            <div class="slide">
+                <div class="slide-number">08</div>
+                <div class="slide-content">
+                    <h2 data-en="<i class='fas fa-bug'></i> Debugging - Finding & Fixing Errors" data-ar="<i class='fas fa-bug'></i> تصحيح الأخطاء - إيجاد وإصلاح الأخطاء"><i class="fas fa-bug"></i> Debugging - Finding & Fixing Errors</h2>
+                    <div class="definition-box">
+                        <p data-en="Debugging is the process of finding and fixing errors in code" data-ar="تصحيح الأخطاء هو عملية إيجاد وإصلاح الأخطاء في الكود">Debugging is the process of finding and fixing errors in code</p>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 1: Using console.log()" data-ar="مثال 1: استخدام console.log()">Example 1: Using console.log()</div>
+                        <pre><code>function calculateSum(a, b) {
+    console.log("a =", a);     // تتبع القيم
+    console.log("b =", b);
+    let sum = a + b;
+    console.log("sum =", sum);
+    return sum;
+}
+
+calculateSum(5, 3);
+// Output: a = 5, b = 3, sum = 8</code></pre>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 2: Common Error - Syntax" data-ar="مثال 2: خطأ شائع - بناء الجملة">Example 2: Common Errors</div>
+                        <pre><code>// ❌ خطأ: نسيان الأقواس
+function sayHi {
+    console.log("Hi");
+}
+
+// ✅ صحيح: إضافة الأقواس
+function sayHi() {
+    console.log("Hi");
+}
+
+// ❌ خطأ: نسيان return
+function getNumber() {
+    let num = 5;  // لم نرجع القيمة
+}
+
+// ✅ صحيح: إضافة return
+function getNumber() {
+    let num = 5;
+    return num;
+}</code></pre>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 3: Logic Error Detection" data-ar="مثال 3: كشف خطأ في المنطق">Example 3: Logic Error Detection</div>
+                        <pre><code>// ❌ خطأ: الشرط غير صحيح
+function isAdult(age) {
+    if (age > 18) {  // يجب أن يكون >= 18
+        return true;
+    }
+}
+
+// ✅ صحيح: الشرط الصحيح
+function isAdult(age) {
+    if (age >= 18) {
+        return true;
+    }
+    return false;
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lesson 9: Debugging - Tools and Techniques -->
+            <div class="slide">
+                <div class="slide-number">09</div>
+                <div class="slide-content">
+                    <h2 data-en="<i class='fas fa-tools'></i> Debugging - Tools & Techniques" data-ar="<i class='fas fa-tools'></i> تصحيح الأخطاء - الأدوات والتقنيات"><i class="fas fa-tools"></i> Debugging - Tools & Techniques</h2>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 1: Using Try-Catch" data-ar="مثال 1: استخدام Try-Catch">Example 1: Using Try-Catch</div>
+                        <pre><code>function safeCalculate(a, b) {
+    try {
+        if (typeof a !== "number" || typeof b !== "number") {
+            throw "Both inputs must be numbers!";
+        }
+        return a + b;
+    } catch (error) {
+        console.log("Error:", error);
+        return 0;
+    }
+}
+
+safeCalculate(5, "three");  // سيطبع الخطأ</code></pre>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 2: Array Bounds Check" data-ar="مثال 2: فحص حدود المصفوفة">Example 2: Array Bounds Check</div>
+                        <pre><code>function getElement(arr, index) {
+    if (index < 0 || index >= arr.length) {
+        console.log("Index out of bounds!");
+        return null;
+    }
+    return arr[index];
+}
+
+let myArray = [1, 2, 3];
+console.log(getElement(myArray, 1));   // Output: 2
+console.log(getElement(myArray, 10));  // Output: Index out of bounds</code></pre>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Example 3: Step-by-Step Debugging" data-ar="مثال 3: تصحيح خطوة بخطوة">Example 3: Step-by-Step Debugging</div>
+                        <pre><code>function debugExample(arr) {
+    console.log("Input array:", arr);
+    
+    let total = 0;
+    console.log("Initial total:", total);
+    
+    for (let i = 0; i < arr.length; i++) {
+        total += arr[i];
+        console.log(`After adding ${arr[i]}: total = ${total}`);
+    }
+    
+    let average = total / arr.length;
+    console.log("Final average:", average);
+    return average;
+}
+
+debugExample([10, 20, 30]);</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lesson 10: Practice Exercises -->
+            <div class="slide">
+                <div class="slide-number">10</div>
+                <div class="slide-content">
+                    <h2 data-en="<i class='fas fa-pencil-alt'></i> Practice Exercises" data-ar="<i class='fas fa-pencil-alt'></i> تمارين عملية"><i class="fas fa-pencil-alt"></i> Practice Exercises</h2>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Exercise 1: Factorial" data-ar="تمرين 1: مضروب الرقم">Exercise 1: Factorial Function</div>
+                        <pre><code>// مضروب الرقم: 5! = 5 × 4 × 3 × 2 × 1 = 120
+function factorial(n) {
+    let result = 1;
+    for (let i = 2; i <= n; i++) {
+        result = result * i;
+    }
+    return result;
+}
+
+console.log(factorial(5));   // Output: 120
+console.log(factorial(3));   // Output: 6</code></pre>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Exercise 2: Fibonacci Sequence" data-ar="تمرين 2: متسلسلة فيبوناتشي">Exercise 2: Fibonacci Sequence</div>
+                        <pre><code>// سلسلة: 0, 1, 1, 2, 3, 5, 8, 13...
+function fibonacci(n) {
+    let a = 0, b = 1;
+    console.log(a);
+    for (let i = 1; i < n; i++) {
+        console.log(b);
+        let temp = a + b;
+        a = b;
+        b = temp;
+    }
+}
+
+fibonacci(7);  // Output: 0, 1, 1, 2, 3, 5, 8</code></pre>
+                    </div>
+
+                    <div class="code-example">
+                        <div class="code-title" data-en="Exercise 3: Palindrome Check" data-ar="تمرين 3: فحص النص المتماثل">Exercise 3: Palindrome Check</div>
+                        <pre><code>// نص متماثل: رادار = رادار
+function isPalindrome(str) {
+    let reversed = "";
+    for (let i = str.length - 1; i >= 0; i--) {
+        reversed += str[i];
+    }
+    return str === reversed;
+}
+
+console.log(isPalindrome("racecar"));  // Output: true
+console.log(isPalindrome("hello"));    // Output: false</code></pre>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p data-en="Learn to code with Code Academy" data-ar="تعلم الكود مع أكاديمية الكود">Learn to code with Code Academy</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

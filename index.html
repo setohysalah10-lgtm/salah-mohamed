@@ -1,0 +1,216 @@
+هبعتلم<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Academy | Learn Programming</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="team.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Arabic Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">💻</span>
+                <h1>Code Academy</h1>
+            </div>
+            <div class="nav-right">
+                <div class="language-switch">
+                    <button id="lang-en" class="lang-btn active">EN</button>
+                    <button id="lang-ar" class="lang-btn">عر</button>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                    <li><a href="presentation.html" data-en="Lessons" data-ar="الدروس">Lessons</a></li>
+                    <li><a href="example.html" data-en="Examples" data-ar="أمثلة">Examples</a></li>
+                    <li><a href="questions.html" data-en="Quiz" data-ar="اختبار">Quiz</a></li>
+                    <li><a href="thanks.html" data-en="About" data-ar="حول">About</a></li>
+                </ul>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <div class="hero-badge" data-en="Welcome to" data-ar="مرحبا بك في">Welcome to</div>
+            <h1 data-en="Code <span class='gradient-text'>Academy</span>" data-ar="أكاديمية <span class='gradient-text'>الكود</span>">Code <span class="gradient-text">Academy</span></h1>
+            <p class="hero-subtitle" data-en="Learn programming with interactive lessons and animations" data-ar="تعلم البرمجة مع دروس تفاعلية وانيميشن">Learn programming with interactive lessons and animations</p>
+            <div class="hero-stats">
+                <div class="stat-box">
+                    <span class="stat-number">10+</span>
+                    <span class="stat-label" data-en="Lessons" data-ar="دروس">Lessons</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label" data-en="Creativity" data-ar="إبداع">Creativity</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label" data-en="Interactive" data-ar="تفاعلي">Interactive</span>
+                </div>
+            </div>
+            <div class="hero-buttons">
+                <a href="presentation.html" class="btn-primary" data-en="Start Learning" data-ar="ابدأ التعلم">Start Learning</a>
+                <a href="example.html" class="btn-secondary" data-en="Try Examples" data-ar="جرب الأمثلة">Try Examples</a>
+            </div>
+            <div class="hero-scroll">
+                <span data-en="Scroll to explore" data-ar="مرر للاستكشاف">Scroll to explore</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="team-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="What You'll Learn" data-ar="ما ستتعلمه">What You'll Learn</span>
+                <h2 data-en="Programming <span class='gradient-text'>Concepts</span>" data-ar="مفاهيم <span class='gradient-text'>البرمجة</span>">Programming <span class="gradient-text">Concepts</span></h2>
+                <p data-en="Master the fundamentals of programming with our interactive curriculum" data-ar="أتقن أساسيات البرمجة مع مناهجنا التفاعلية">Master the fundamentals of programming with our interactive curriculum</p>
+            </div>
+
+            <div class="team-grid">
+                <!-- Concept 1 - Variables -->
+                <div class="team-card leader-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="avatar-wrapper">
+                                <div class="avatar-glow"></div>
+                                <div class="avatar">
+                                    <i class="fas fa-box"></i>
+                                </div>
+                                <div class="role-badge">
+                                    <i class="fas fa-star"></i>
+                                    Variables
+                                </div>
+                            </div>
+                            <h3 data-en="Variables" data-ar="المتغيرات">Variables</h3>
+                            <p class="member-description" data-en="Store and manipulate data" data-ar="تخزين ومعالجة البيانات">Store and manipulate data</p>
+                            <div class="card-decoration"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Concept 2 - Loops -->
+                <div class="team-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="avatar-wrapper">
+                                <div class="avatar-glow"></div>
+                                <div class="avatar explanation-color">
+                                    <i class="fas fa-sync"></i>
+                                </div>
+                                <div class="role-badge explanation-badge">
+                                    <i class="fas fa-repeat"></i>
+                                    Loops
+                                </div>
+                            </div>
+                            <h3 data-en="Loops" data-ar="الحلقات">Loops</h3>
+                            <p class="member-description" data-en="Repeat actions efficiently" data-ar="تكرار الإجراءات بكفاءة">Repeat actions efficiently</p>
+                            <div class="card-decoration"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Concept 3 - Functions -->
+                <div class="team-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="avatar-wrapper">
+                                <div class="avatar-glow"></div>
+                                <div class="avatar powerpoint-color">
+                                    <i class="fas fa-cogs"></i>
+                                </div>
+                                <div class="role-badge ppt-badge">
+                                    <i class="fas fa-function"></i>
+                                    Functions
+                                </div>
+                            </div>
+                            <h3 data-en="Functions" data-ar="الدوال">Functions</h3>
+                            <p class="member-description" data-en="Reusable code blocks" data-ar="كتل كود قابلة للإعادة">Reusable code blocks</p>
+                            <div class="card-decoration"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Concept 4 - Arrays -->
+                <div class="team-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="avatar-wrapper">
+                                <div class="avatar-glow"></div>
+                                <div class="avatar material-color">
+                                    <i class="fas fa-list"></i>
+                                </div>
+                                <div class="role-badge material-badge">
+                                    <i class="fas fa-array"></i>
+                                    Arrays
+                                </div>
+                            </div>
+                            <h3 data-en="Arrays" data-ar="المصفوفات">Arrays</h3>
+                            <p class="member-description" data-en="Store multiple values" data-ar="تخزين قيم متعددة">Store multiple values</p>
+                            <div class="card-decoration"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Concept 5 - Objects -->
+                <div class="team-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="avatar-wrapper">
+                                <div class="avatar-glow"></div>
+                                <div class="avatar material-color">
+                                    <i class="fas fa-cube"></i>
+                                </div>
+                                <div class="role-badge material-badge">
+                                    <i class="fas fa-object"></i>
+                                    Objects
+                                </div>
+                            </div>
+                            <h3 data-en="Objects" data-ar="الكائنات">Objects</h3>
+                            <p class="member-description" data-en="Complex data structures" data-ar="هياكل بيانات معقدة">Complex data structures</p>
+                            <div class="card-decoration"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon">💻</span>
+                    <h3>Code Academy</h3>
+                </div>
+                <p data-en="Learn to code, create, innovate" data-ar="تعلم الكود، أنشئ، ابتكر">Learn to code, create, innovate</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

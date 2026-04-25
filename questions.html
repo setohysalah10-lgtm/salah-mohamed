@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programming Quiz | Code Academy</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="team.css">
+    <link rel="stylesheet" href="questions.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Arabic Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">💻</span>
+                <h1>Code Academy</h1>
+            </div>
+            <div class="nav-right">
+                <div class="language-switch">
+                    <button id="lang-en" class="lang-btn active">EN</button>
+                    <button id="lang-ar" class="lang-btn">عر</button>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                    <li><a href="presentation.html" data-en="Lessons" data-ar="الدروس">Lessons</a></li>
+                    <li><a href="example.html" data-en="Examples" data-ar="أمثلة">Examples</a></li>
+                    <li><a href="questions.html" class="active" data-en="Quiz" data-ar="اختبار">Quiz</a></li>
+                    <li><a href="thanks.html" data-en="About" data-ar="حول">About</a></li>
+                </ul>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Questions Hero -->
+    <section class="questions-hero">
+        <div class="container">
+            <h1 data-en="Programming Quiz" data-ar="اختبار البرمجة">Programming Quiz</h1>
+            <p data-en="Test your programming knowledge" data-ar="اختبر معرفتك بالبرمجة">Test your programming knowledge</p>
+        </div>
+    </section>
+
+    <!-- Questions Content -->
+    <section class="questions-section">
+        <div class="container">
+            
+            <!-- Section: Quiz Questions -->
+            <div class="questions-category">
+                <h2 data-en="<i class='fas fa-brain'></i> Programming Quiz" data-ar="<i class='fas fa-brain'></i> اختبار البرمجة"><i class="fas fa-brain"></i> Programming Quiz</h2>
+                
+                <div class="questions-grid">
+                    <!-- Question 1 -->
+                    <div class="question-card">
+                        <div class="question-header">
+                            <i class="fas fa-code"></i>
+                            <h3 data-en="What is a variable?" data-ar="ما هي المتغير؟">What is a variable?</h3>
+                            <i class="fas fa-chevron-down toggle-icon"></i>
+                        </div>
+                        <div class="question-body">
+                            <div class="answer-content">
+                                <p data-en="A <strong>variable</strong> is a container that stores data values" data-ar="<strong>المتغير</strong> هو حاوية تخزن قيم البيانات">A <strong>variable</strong> is a container that stores data values</p>
+                                <div class="example-box">
+                                    <i class="fas fa-example"></i>
+                                    <p data-en="let age = 25; // age is a variable" data-ar="let age = 25; // age متغير">let age = 25; // age is a variable</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 2 -->
+                    <div class="question-card">
+                        <div class="question-header">
+                            <i class="fas fa-sync"></i>
+                            <h3 data-en="What is a loop?" data-ar="ما هي الحلقة؟">What is a loop?</h3>
+                            <i class="fas fa-chevron-down toggle-icon"></i>
+                        </div>
+                        <div class="question-body">
+                            <div class="answer-content">
+                                <p data-en="A <strong>loop</strong> repeats code multiple times" data-ar="<strong>الحلقة</strong> تكرر الكود عدة مرات">A <strong>loop</strong> repeats code multiple times</p>
+                                <div class="formula-display">
+                                    <span>for(let i = 0; i < 5; i++) { console.log(i); }</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 3 -->
+                    <div class="question-card">
+                        <div class="question-header">
+                            <i class="fas fa-cogs"></i>
+                            <h3 data-en="What is a function?" data-ar="ما هي الدالة؟">What is a function?</h3>
+                            <i class="fas fa-chevron-down toggle-icon"></i>
+                        </div>
+                        <div class="question-body">
+                            <div class="answer-content">
+                                <p data-en="<strong>Functions</strong> are reusable blocks of code" data-ar="<strong>الدوال</strong> هي كتل كود قابلة للإعادة"> <strong>Functions</strong> are reusable blocks of code</p>
+                                <div class="formula-display">
+                                    <span>function greet(name) { return "Hello " + name; }</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 4 -->
+                    <div class="question-card">
+                        <div class="question-header">
+                            <i class="fas fa-list"></i>
+                            <h3 data-en="What is an array?" data-ar="ما هي المصفوفة؟">What is an array?</h3>
+                            <i class="fas fa-chevron-down toggle-icon"></i>
+                        </div>
+                        <div class="question-body">
+                            <div class="answer-content">
+                                <p data-en="An <strong>array</strong> stores multiple values in one variable" data-ar="<strong>المصفوفة</strong> تخزن قيم متعددة في متغير واحد">An <strong>array</strong> stores multiple values in one variable</p>
+                                <div class="formula-display">
+                                    <span>let fruits = ["Apple", "Banana", "Orange"];</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section: Code Examples -->
+            <div class="questions-category">
+                <h2 data-en="<i class='fas fa-code'></i> Code Examples" data-ar="<i class='fas fa-code'></i> أمثلة الكود"><i class="fas fa-code"></i> Code Examples</h2>
+                
+                <div class="examples-grid">
+                    <!-- Example 1 -->
+                    <div class="example-card">
+                        <div class="example-header">
+                            <span class="example-number">01</span>
+                            <h3 data-en="Variables" data-ar="المتغيرات">Variables</h3>
+                        </div>
+                        <div class="example-content">
+                            <p class="example-question" data-en="Create variables for name and age" data-ar="أنشئ متغيرات للاسم والعمر">Create variables for name and age</p>
+                            <div class="solution">
+                                <h4 data-en="Solution:" data-ar="الحل:">Solution:</h4>
+                                <p class="formula">let name = "John";</p>
+                                <p class="formula">let age = 25;</p>
+                                <p class="answer" data-en="Variables store data!" data-ar="المتغيرات تخزن البيانات!">Variables store data!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Example 2 -->
+                    <div class="example-card">
+                        <div class="example-header">
+                            <span class="example-number">02</span>
+                            <h3 data-en="Loops" data-ar="الحلقات">Loops</h3>
+                        </div>
+                        <div class="example-content">
+                            <p class="example-question" data-en="Print numbers 1 to 5" data-ar="اطبع الأرقام من 1 إلى 5">Print numbers 1 to 5</p>
+                            <div class="solution">
+                                <h4 data-en="Solution:" data-ar="الحل:">Solution:</h4>
+                                <p class="formula">for(let i = 1; i <= 5; i++) {</p>
+                                <p class="formula">&nbsp;&nbsp;console.log(i);</p>
+                                <p class="formula">}</p>
+                                <p class="answer" data-en="Loops repeat code!" data-ar="الحلقات تكرر الكود!">Loops repeat code!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Example 3 -->
+                    <div class="example-card">
+                        <div class="example-header">
+                            <span class="example-number">03</span>
+                            <h3 data-en="Functions" data-ar="الدوال">Functions</h3>
+                        </div>
+                        <div class="example-content">
+                            <p class="example-question" data-en="Create a greeting function" data-ar="أنشئ دالة تحية">Create a greeting function</p>
+                            <div class="solution">
+                                <h4 data-en="Solution:" data-ar="الحل:">Solution:</h4>
+                                <p class="formula">function greet(name) {</p>
+                                <p class="formula">&nbsp;&nbsp;return "Hello " + name;</p>
+                                <p class="formula">}</p>
+                                <p class="answer" data-en="Functions are reusable!" data-ar="الدوال قابلة للإعادة!">Functions are reusable!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Example 4 -->
+                    <div class="example-card">
+                        <div class="example-header">
+                            <span class="example-number">04</span>
+                            <h3 data-en="Arrays" data-ar="المصفوفات">Arrays</h3>
+                        </div>
+                        <div class="example-content">
+                            <p class="example-question" data-en="Create and use an array" data-ar="أنشئ واستخدم مصفوفة">Create and use an array</p>
+                            <div class="solution">
+                                <h4 data-en="Solution:" data-ar="الحل:">Solution:</h4>
+                                <p class="formula">let fruits = ["Apple", "Banana"];</p>
+                                <p class="formula">fruits.push("Orange");</p>
+                                <p class="formula">console.log(fruits.length);</p>
+                                <p class="answer" data-en="Arrays store lists!" data-ar="المصفوفات تخزن القوائم!">Arrays store lists!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Example 5 -->
+                    <div class="example-card highlight">
+                        <div class="example-header">
+                            <span class="example-number">05</span>
+                            <h3 data-en="Complete Program" data-ar="برنامج كامل">Complete Program</h3>
+                        </div>
+                        <div class="example-content">
+                            <p class="example-question" data-en="Calculate sum of numbers 1-10" data-ar="احسب مجموع الأرقام من 1-10">Calculate sum of numbers 1-10</p>
+                            <div class="solution">
+                                <h4 data-en="Solution:" data-ar="الحل:">Solution:</h4>
+                                <div class="multi-step">
+                                    <p><strong>let sum = 0;</strong></p>
+                                    <p><strong>for(let i = 1; i <= 10; i++) {</strong></p>
+                                    <p><strong>&nbsp;&nbsp;sum += i;</strong></p>
+                                    <p><strong>}</strong></p>
+                                </div>
+                                <div class="multi-step result">
+                                    <p data-en="<strong>Result: 55</strong>" data-ar="<strong>النتيجة: 55</strong>"><strong>Result: 55</strong></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section: Interactive Quiz -->
+            <div class="questions-category">
+                <h2 data-en="<i class='fas fa-question-circle'></i> Interactive Quiz" data-ar="<i class='fas fa-question-circle'></i> اختبار تفاعلي"><i class="fas fa-question-circle"></i> Interactive Quiz</h2>
+                
+                <div class="quiz-container">
+                    <div class="quiz-question" id="quiz-q1">
+                        <h3 data-en="Question 1: What does 'let' do in JavaScript?" data-ar="السؤال 1: ماذا يفعل 'let' في JavaScript؟">Question 1: What does 'let' do in JavaScript?</h3>
+                        <div class="quiz-options">
+                            <label><input type="radio" name="q1" value="a"> <span data-en="Creates a variable" data-ar="ينشئ متغير">Creates a variable</span></label>
+                            <label><input type="radio" name="q1" value="b"> <span data-en="Creates a function" data-ar="ينشئ دالة">Creates a function</span></label>
+                            <label><input type="radio" name="q1" value="c"> <span data-en="Creates a loop" data-ar="ينشئ حلقة">Creates a loop</span></label>
+                        </div>
+                    </div>
+                    
+                    <div class="quiz-question" id="quiz-q2">
+                        <h3 data-en="Question 2: What is the output of: console.log(2 + 3);" data-ar="السؤال 2: ما هو خرج: console.log(2 + 3);">Question 2: What is the output of: console.log(2 + 3);</h3>
+                        <div class="quiz-options">
+                            <label><input type="radio" name="q2" value="a"> <span>23</span></label>
+                            <label><input type="radio" name="q2" value="b"> <span>5</span></label>
+                            <label><input type="radio" name="q2" value="c"> <span>2 + 3</span></label>
+                        </div>
+                    </div>
+                    
+                    <div class="quiz-question" id="quiz-q3">
+                        <h3 data-en="Question 3: Which is a correct array?" data-ar="السؤال 3: أي منها مصفوفة صحيحة؟">Question 3: Which is a correct array?</h3>
+                        <div class="quiz-options">
+                            <label><input type="radio" name="q3" value="a"> <span>let arr = "hello";</span></label>
+                            <label><input type="radio" name="q3" value="b"> <span>let arr = [1, 2, 3];</span></label>
+                            <label><input type="radio" name="q3" value="c"> <span>let arr = {a: 1};</span></label>
+                        </div>
+                    </div>
+                    
+                    <button class="quiz-submit" data-en="Check Answers" data-ar="تحقق من الإجابات">Check Answers</button>
+                    <div class="quiz-result" id="quiz-result"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p data-en="Test your programming knowledge!" data-ar="اختبر معرفتك بالبرمجة!">Test your programming knowledge!</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Toggle Questions
+        document.querySelectorAll('.question-header').forEach(header => {
+            header.addEventListener('click', () => {
+                const card = header.parentElement;
+                card.classList.toggle('active');
+            });
+        });
+
+        // Toggle Answers
+        function toggleAnswers() {
+            const answers = document.getElementById('answers');
+            answers.classList.toggle('show');
+        }
+    </script>
+</body>
+</html>
+

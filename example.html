@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Examples | Code Academy</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="team.css">
+    <link rel="stylesheet" href="example.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Arabic Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">💻</span>
+                <h1>Code Academy</h1>
+            </div>
+            <div class="nav-right">
+                <div class="language-switch">
+                    <button id="lang-en" class="lang-btn active">EN</button>
+                    <button id="lang-ar" class="lang-btn">عر</button>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                    <li><a href="presentation.html" data-en="Lessons" data-ar="الدروس">Lessons</a></li>
+                    <li><a href="example.html" class="active" data-en="Examples" data-ar="أمثلة">Examples</a></li>
+                    <li><a href="questions.html" data-en="Quiz" data-ar="اختبار">Quiz</a></li>
+                    <li><a href="thanks.html" data-en="About" data-ar="حول">About</a></li>
+                </ul>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Example Hero -->
+    <section class="example-hero">
+        <div class="container">
+            <h1 data-en="Interactive Examples" data-ar="أمثلة تفاعلية">Interactive Examples</h1>
+            <p data-en="Try programming concepts with live code" data-ar="جرب مفاهيم البرمجة مع كود حي">Try programming concepts with live code</p>
+        </div>
+    </section>
+
+    <!-- Example Content -->
+    <section class="example-section">
+        <div class="container">
+            <div class="example-container">
+                <!-- Example 1: Variables -->
+                <div class="code-example">
+                    <div class="example-icon">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <div class="example-content">
+                        <h3 data-en="Variables Example" data-ar="مثال على المتغيرات">Variables Example</h3>
+                        <div class="code-block">
+                            <pre><code data-en="let name = 'John';
+let age = 25;
+let isStudent = true;
+
+console.log('Hello ' + name);
+console.log('Age: ' + age);" data-ar="let name = 'John';
+let age = 25;
+let isStudent = true;
+
+console.log('Hello ' + name);
+console.log('Age: ' + age);"></code></pre>
+                        </div>
+                        <button class="run-btn" data-en="Run Code" data-ar="شغل الكود">Run Code</button>
+                        <div class="output"></div>
+                    </div>
+                </div>
+
+                <!-- Example 2: Loops -->
+                <div class="code-example">
+                    <div class="example-icon">
+                        <i class="fas fa-sync"></i>
+                    </div>
+                    <div class="example-content">
+                        <h3 data-en="Loops Example" data-ar="مثال على الحلقات">Loops Example</h3>
+                        <div class="code-block">
+                            <pre><code data-en="for(let i = 1; i <= 5; i++) {
+    console.log('Count: ' + i);
+}" data-ar="for(let i = 1; i <= 5; i++) {
+    console.log('Count: ' + i);
+}"></code></pre>
+                        </div>
+                        <button class="run-btn" data-en="Run Code" data-ar="شغل الكود">Run Code</button>
+                        <div class="output"></div>
+                    </div>
+                </div>
+
+                <!-- Example 3: Functions -->
+                <div class="code-example">
+                    <div class="example-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <div class="example-content">
+                        <h3 data-en="Functions Example" data-ar="مثال على الدوال">Functions Example</h3>
+                        <div class="code-block">
+                            <pre><code data-en="function greet(name) {
+    return 'Hello ' + name + '!';
+}
+
+console.log(greet('World'));
+console.log(greet('Code Academy'));" data-ar="function greet(name) {
+    return 'Hello ' + name + '!';
+}
+
+console.log(greet('World'));
+console.log(greet('Code Academy'));"></code></pre>
+                        </div>
+                        <button class="run-btn" data-en="Run Code" data-ar="شغل الكود">Run Code</button>
+                        <div class="output"></div>
+                    </div>
+                </div>
+
+                <!-- Example 4: Arrays -->
+                <div class="code-example">
+                    <div class="example-icon">
+                        <i class="fas fa-list"></i>
+                    </div>
+                    <div class="example-content">
+                        <h3 data-en="Arrays Example" data-ar="مثال على المصفوفات">Arrays Example</h3>
+                        <div class="code-block">
+                            <pre><code data-en="let fruits = ['Apple', 'Banana', 'Orange'];
+
+console.log('First fruit: ' + fruits[0]);
+console.log('Total fruits: ' + fruits.length);
+
+fruits.push('Grape');
+console.log('Added Grape: ' + fruits);" data-ar="let fruits = ['Apple', 'Banana', 'Orange'];
+
+console.log('First fruit: ' + fruits[0]);
+console.log('Total fruits: ' + fruits.length);
+
+fruits.push('Grape');
+console.log('Added Grape: ' + fruits);"></code></pre>
+                        </div>
+                        <button class="run-btn" data-en="Run Code" data-ar="شغل الكود">Run Code</button>
+                        <div class="output"></div>
+                    </div>
+                </div>
+
+                <!-- Example 5: Objects -->
+                <div class="code-example">
+                    <div class="example-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <div class="example-content">
+                        <h3 data-en="Objects Example" data-ar="مثال على الكائنات">Objects Example</h3>
+                        <div class="code-block">
+                            <pre><code data-en="let student = {
+    name: 'Alice',
+    age: 20,
+    grade: 'A'
+};
+
+console.log('Name: ' + student.name);
+console.log('Age: ' + student.age);
+student.age = 21;
+console.log('New age: ' + student.age);" data-ar="let student = {
+    name: 'Alice',
+    age: 20,
+    grade: 'A'
+};
+
+console.log('Name: ' + student.name);
+console.log('Age: ' + student.age);
+student.age = 21;
+console.log('New age: ' + student.age);"></code></pre>
+                        </div>
+                        <button class="run-btn" data-en="Run Code" data-ar="شغل الكود">Run Code</button>
+                        <div class="output"></div>
+                    </div>
+                </div>
+
+                <!-- Example 6: Interactive -->
+                <div class="code-example">
+                    <div class="example-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div class="example-content">
+                        <h3 data-en="Interactive Example" data-ar="مثال تفاعلي">Interactive Example</h3>
+                        <div class="interactive-input">
+                            <input type="text" id="userName" placeholder="Enter your name" data-en="Enter your name" data-ar="أدخل اسمك">
+                            <button id="greetBtn" data-en="Greet Me!" data-ar="حييني!">Greet Me!</button>
+                        </div>
+                        <div class="output" id="greetOutput"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Try More -->
+            <div class="laws-download">
+                <p data-en="Ready to create your own programs?" data-ar="جاهز لإنشاء برامجك الخاصة؟">Ready to create your own programs?</p>
+                <a href="presentation.html" class="btn-download" data-en="Start Learning" data-ar="ابدأ التعلم">
+                    <i class="fas fa-rocket"></i>
+                    Start Learning
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p data-en="Practice makes perfect - Code Academy" data-ar="الممارسة تجعل الكمال - أكاديمية الكود">Practice makes perfect - Code Academy</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
